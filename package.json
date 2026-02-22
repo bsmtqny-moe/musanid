@@ -1,0 +1,33 @@
+{
+  "name": "technical-dashboard",
+  "version": "1.0.0",
+  "description": "A professional React application featuring a technical dashboard with charts and navigation.",
+  "main": "src/main.tsx",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "serve": "vite preview"
+  },
+  "dependencies": {
+    "react": "^18.0.0",
+    "react-dom": "^18.0.0",
+    "tailwindcss": "^3.0.0",
+    "chart.js": "^3.0.0",
+    "react-chartjs-2": "^3.0.0"
+  },
+  "devDependencies": {
+    "typescript": "^4.0.0",
+    "vite": "^3.0.0",
+    "postcss": "^8.0.0",
+    "autoprefixer": "^10.0.0"
+  },
+  "keywords": [
+    "react",
+    "vite",
+    "dashboard",
+    "charts",
+    "tailwindcss"
+  ],
+  "author": "Your Name",
+  "license": "MIT"
+}
